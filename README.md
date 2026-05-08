@@ -1,4 +1,4 @@
-# Raylib C++ Demo
+# Raylib Snake Game C++ Demo
 
 A small C++ demo project built with [raylib](https://www.raylib.com/).
 
