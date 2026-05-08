@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "F:/PROJECTS/_CODE_/SNAKE GAME WITH RAYLIB",
+    "command": "C:/raylib/w64devkit/bin/g++.exe -std=c++14 -D_DEFAULT_SOURCE -DPLATFORM_DESKTOP -DGRAPHICS_API_OPENGL_33 -I. -IC:/raylib/raylib/src -IC:/raylib/raylib/src/external -c main.cpp",
+    "file": "F:/PROJECTS/_CODE_/SNAKE GAME WITH RAYLIB/main.cpp"
+  }
+]
